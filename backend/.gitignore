@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+venv/
+.venv/
+
+# Environment variables
+.env
+
+# Firebase credentials
+firebase-service-account.json
+
+# SQLite databases
+*.db
+
+# Generated files
+backend/uploads/*
+backend/outputs/*
+
+# Logs
+*.log
