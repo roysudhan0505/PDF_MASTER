@@ -5,6 +5,10 @@ from firebase_admin import credentials, firestore
 from pathlib import Path
 from datetime import datetime, timezone
 
+import os
+import json
+import base64
+
 
 # Firebase service account location
 BASE_DIR = Path(__file__).resolve().parent
@@ -24,9 +28,31 @@ def initialize_database():
 
         if not firebase_admin._apps:
 
-            cred = credentials.Certificate(
-                str(SERVICE_ACCOUNT)
+            # Vercel environment variable
+            firebase_credentials = os.environ.get(
+                "FIREBASE_SERVICE_ACCOUNT_BASE64"
             )
+
+            if firebase_credentials:
+
+                decoded_credentials = base64.b64decode(
+                    firebase_credentials
+                ).decode("utf-8")
+
+                service_account_info = json.loads(
+                    decoded_credentials
+                )
+
+                cred = credentials.Certificate(
+                    service_account_info
+                )
+
+            # Local development
+            else:
+
+                cred = credentials.Certificate(
+                    str(SERVICE_ACCOUNT)
+                )
 
             firebase_admin.initialize_app(cred)
 

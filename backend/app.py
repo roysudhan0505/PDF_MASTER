@@ -21,7 +21,7 @@ app = Flask(__name__)
 CORS(app)
 
 
-# Initialize Supabase PostgreSQL
+# Initialize Firebase Firestore
 initialize_database()
 
 
@@ -168,7 +168,7 @@ def process_pdf():
             }), 400
 
 
-        # Save operation details in Supabase
+        # Save operation details in Firebase Firestore
 
         uploaded_filenames = ", ".join(
             file.filename for file in files
