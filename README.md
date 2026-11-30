@@ -10,7 +10,6 @@ PDF MASTER currently supports the following operations:
 - **Split PDF** – Extract specific pages from a PDF using custom page selections.
 - **Images to PDF** – Convert multiple images into a single PDF document.
 - **PDF to Images** – Convert PDF pages into images and download them as a ZIP file.
-- **Processing History** – Store and retrieve PDF processing history using Firebase Firestore.
 
 ## 🛠️ Technologies Used
 
@@ -163,7 +162,7 @@ The planned deployment platform is **Vercel**, with GitHub integration for sourc
 **Roys Sudhan B.**
 
 Artificial Intelligence and Machine Learning  
-MVJ College of Engineering, Bengaluru, Karnataka.
+Engineering
 
 GitHub: https://github.com/roysudhan0505
 
