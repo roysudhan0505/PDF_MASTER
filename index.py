@@ -6,4 +6,4 @@ BACKEND_DIR = BASE_DIR / "backend"
 
 sys.path.insert(0, str(BACKEND_DIR))
 
-from app import app
+from application import app
