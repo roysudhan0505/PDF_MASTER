@@ -160,6 +160,7 @@ The planned deployment platform is **Vercel**, with GitHub integration for sourc
 ## 👨‍💻 Developer
 
 **Roys Sudhan B.**
+
 Artificial Intelligence and Machine Learning  
 Engineer
 
