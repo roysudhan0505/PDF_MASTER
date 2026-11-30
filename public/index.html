@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PDF MASTER - Free PDF Tools</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+  
+<body>
+  
+  <header>
+      <nav class="navbar">
+          <div class="logo">PDF <span>MASTER</span></div>
+    
+          <ul class="nav-links">
+              <li><a href="#">Home</a></li>
+              <li><a href="#tools">Tools</a></li>
+              <li><a href="#about">About</a></li>
+          </ul>
+
+    
+          <button class="nav-button">Get Started</button>
+      </nav>
+  </header>
+
+  
+  <section class="hero">
+      <h1>Your All-in-one <span>PDF Solution</span></h1>
+      
+      <p>
+        Merge, split, convert and manage your PDF files easily with PDF MASTER.
+      </p>
+      
+      <a href="#tools" class="hero-button">Explore PDF Tools</a>
+  </section>
+  
+  <section class="tools-section" id="tools">
+ 
+      <h2>Explore Our PDF Tools</h2>
+      
+      <p class="section-description">
+        Everything you need to manage your PDF files in one place.
+      </p>
+      
+      <div class="tools-container">
+
+        <div class="tool-card">
+          <div class="tool-icon">📑</div>
+          <h3>Merge PDF</h3>
+          <p>Combine multiple PDF files into one document.</p>
+          <button onclick="selectTool('merge')">Use Tool</button>
+        </div>
+
+        
+        <div class="tool-card">
+          <div class="tool-icon">✂️</div>
+          <h3>Split PDF</h3>
+          <p>Extract specific pages from your PDF.</p>
+          <button onclick="selectTool('split')">Use Tool</button>
+        </div>
+
+        
+        <div class="tool-card">
+          <div class="tool-icon">🖼️</div>
+          <h3>PDF to Images</h3>
+          <p>Convert your PDF pages into images.</p>
+          <button onclick="selectTool('pdf-to-images')">Use Tool</button>
+        </div>
+
+        
+        <div class="tool-card">
+          <div class="tool-icon">📄</div>
+          <h3>Images to PDF</h3>
+          <p>Convert your images into a PDF document.</p>
+          <button onclick="selectTool('images-to-pdf')">Use Tool</button>
+        </div>
+
+        
+      </div>
+
+      
+    </section>
+
+  
+    <section class="upload-section" id="upload">
+      
+      <h2 id="upload-title">Ready to manage your PDFs?</h2>
+      
+      <p id="upload-description">
+        Select a PDF tool above to get started.
+      </p>
+      
+      <input type="file" id="fileInput" hidden multiple>
+
+      <div id="split-options" hidden>
+
+    <label for="pageSelection">
+        <span>Enter Pages to Extract</span>
+    </label>
+
+    <input
+        type="text"
+        id="pageSelection"
+        placeholder="Example: 1-5 or 2,4,6"
+    >
+
+    <small>
+        Enter page ranges or individual page numbers.
+    </small>
+
+</div>
+
+      
+      <button class="upload-button" onclick="uploadFiles()">Select Files</button>
+
+      
+      <div id="file-list"></div>
+
+      
+      <button id="process-button" onclick="processFiles()" hidden>
+        
+        Process Files
+      </button>
+
+      
+      <p id="status"></p>
+
+      
+    </section>
+  
+    <footer id="about">
+      <h3>PDF MASTER</h3>
+      <p>Making PDF management simple and easy.</p>
+      <p>© 2026 PDF MASTER.  All rights reserved.</p>
+    </footer>
+
+  
+    <script src="js/script.js"></script>
+  </body>
+</html>
